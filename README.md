@@ -4,7 +4,7 @@ This repository contains a Convolutional Neural Network (CNN) model, built in Py
 
 The main script `sign.py` handles data loading, model building, training, and evaluation.
 
-## 🚀 Model Performance
+## Model Performance
 
 The model was trained and evaluated on the provided dataset, achieving approximately **84% accuracy** on the test set with an **AUC-ROC score of 0.98**.
 
@@ -28,7 +28,7 @@ The confusion matrix provides a detailed breakdown of the model's performance, s
 
 ![Confusion Matrix](confusion_matrix.png)
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 * **Python 3.x**
 * **TensorFlow / Keras** (for building and training the CNN)
@@ -37,7 +37,7 @@ The confusion matrix provides a detailed breakdown of the model's performance, s
 * **Matplotlib / Seaborn** (for plotting)
 * **OpenCV (cv2)** (for image processing)
 
-## 🏁 How to Use
+## How to Use
 
 1.  **Clone the repository:**
     ```bash
